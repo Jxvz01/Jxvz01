@@ -29,9 +29,15 @@
 <br/><br/>
 
 <!-- 01 // CURRENT CHAPTER -->
-<img src="./assets/header-chapter.svg" alt="Chapter 01: Current Chapter" width="100%" />
+<img src="./assets/header-chapter.svg" alt="Chapter 01 / Currently Building — The Things Taking Shape." width="100%" />
 <br/><br/>
-<img src="./assets/current-chapter.svg" alt="Currently Building, Exploring, Learning, and Current Experiments" width="100%" />
+<a href="https://www.none.co.in" target="_blank">
+  <img src="./assets/none-homepage.png" alt="none. — An intelligent companion for the home (https://www.none.co.in)" width="100%" />
+</a>
+<br/>
+<a href="https://www.none.co.in" target="_blank">
+  <img src="./assets/none-caption.svg" alt="none. — An intelligent companion for the home. Visit website." width="100%" />
+</a>
 
 <br/><br/>
 
