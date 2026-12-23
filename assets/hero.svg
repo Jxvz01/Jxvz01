@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%" role="img" aria-label="H. Jeevan — Curious enough to imagine. Stubborn enough to build.">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E5D8C5" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E5D8C5" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="portraitClip">
+      <rect x="760" y="54" width="388" height="412" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Canvas: Oxide Burgundy -->
+  <rect width="1200" height="520" rx="8" fill="#54252F"/>
+  <rect width="1200" height="520" rx="8" fill="url(#grid)"/>
+
+  <!-- Outer Editorial Frame -->
+  <rect x="20" y="20" width="1160" height="480" rx="4" fill="none" stroke="#E5D8C5" stroke-width="1" stroke-opacity="0.35"/>
+
+  <!-- Corner Registration Marks -->
+  <path d="M 14 32 L 14 14 L 32 14" fill="none" stroke="#E5D8C5" stroke-width="2"/>
+  <path d="M 1168 14 L 1186 14 L 1186 32" fill="none" stroke="#E5D8C5" stroke-width="2"/>
+  <path d="M 14 488 L 14 506 L 32 506" fill="none" stroke="#E5D8C5" stroke-width="2"/>
+  <path d="M 1168 506 L 1186 506 L 1186 488" fill="none" stroke="#E5D8C5" stroke-width="2"/>
+
+  <!-- Top Editorial Meta Bar -->
+  <line x1="20" y1="54" x2="1180" y2="54" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+  <text x="48" y="41" fill="#E5D8C5" fill-opacity="0.75" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="3">EDITION 2027 // MYSURU, INDIA</text>
+  <text x="720" y="41" fill="#E5D8C5" fill-opacity="0.75" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="3" text-anchor="end">JXVZ01 // ARCHIVE &amp; STUDIO</text>
+  <circle cx="1152" cy="37" r="4" fill="#E5D8C5">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1138" y="41" fill="#E5D8C5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="2" text-anchor="end">ONLINE</text>
+
+  <!-- Vertical Split Divider -->
+  <line x1="740" y1="54" x2="740" y2="500" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <!-- LEFT COLUMN: IDENTITY & STORY -->
+  <text x="52" y="106" fill="#E5D8C5" fill-opacity="0.65" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="4">00 — DIRECTOR'S CUT</text>
+
+  <!-- Hero Name -->
+  <text x="50" y="182" fill="#E5D8C5" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="2">H. JEEVAN</text>
+
+  <!-- Tagline -->
+  <rect x="52" y="206" width="54" height="2" fill="#E5D8C5"/>
+  <text x="120" y="212" fill="#E5D8C5" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" letter-spacing="0.5">Curious enough to imagine. Stubborn enough to build.</text>
+
+  <!-- Short Introduction -->
+  <text x="52" y="264" fill="#E5D8C5" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">Engineering student, founder &amp; creative technologist designing</text>
+  <text x="52" y="288" fill="#E5D8C5" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">across autonomous AI, embedded hardware, IoT, and consumer brands.</text>
+
+  <!-- Focus Pillars -->
+  <g transform="translate(52, 326)">
+    <rect x="0" y="0" width="142" height="30" rx="2" fill="#E5D8C5" fill-opacity="0.1" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.45"/>
+    <text x="71" y="19" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2" text-anchor="middle">EMBEDDED / IOT</text>
+
+    <rect x="154" y="0" width="128" height="30" rx="2" fill="#E5D8C5" fill-opacity="0.1" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.45"/>
+    <text x="218" y="19" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2" text-anchor="middle">APPLIED AI</text>
+
+    <rect x="294" y="0" width="136" height="30" rx="2" fill="#E5D8C5" fill-opacity="0.1" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.45"/>
+    <text x="362" y="19" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2" text-anchor="middle">FULL-STACK</text>
+
+    <rect x="442" y="0" width="150" height="30" rx="2" fill="#E5D8C5" fill-opacity="0.1" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.45"/>
+    <text x="517" y="19" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2" text-anchor="middle">PRODUCT &amp; FILM</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip (Left) -->
+  <line x1="20" y1="420" x2="740" y2="420" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+  <g transform="translate(52, 444)">
+    <text x="0" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">PUBLIC REPOS</text>
+    <text x="0" y="24" fill="#E5D8C5" font-family="Georgia, serif" font-size="22" font-weight="700">20</text>
+
+    <line x1="120" y1="-10" x2="120" y2="30" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+    <text x="145" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">CONTRIBUTIONS</text>
+    <text x="145" y="24" fill="#E5D8C5" font-family="Georgia, serif" font-size="22" font-weight="700">9,627+</text>
+
+    <line x1="305" y1="-10" x2="305" y2="30" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+    <text x="330" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">LONGEST STREAK</text>
+    <text x="330" y="24" fill="#E5D8C5" font-family="Georgia, serif" font-size="22" font-weight="700">112 DAYS</text>
+
+    <line x1="490" y1="-10" x2="490" y2="30" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.25"/>
+    <text x="515" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">HANDLE</text>
+    <text x="515" y="24" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="18" font-weight="700">@Jxvz01</text>
+  </g>
+
+  <!-- RIGHT COLUMN: CUSTOM ILLUSTRATED EDITORIAL PORTRAIT -->
+  <g clip-path="url(#portraitClip)">
+    <!-- Subtle dot matrix backdrop -->
+    <rect x="760" y="70" width="388" height="396" fill="url(#dots)"/>
+
+    <!-- Architectural Halo / Orbital Rings -->
+    <circle cx="954" cy="240" r="148" fill="none" stroke="#E5D8C5" stroke-width="1" stroke-opacity="0.35"/>
+    <circle cx="954" cy="240" r="168" fill="none" stroke="#E5D8C5" stroke-width="0.8" stroke-dasharray="4 8" stroke-opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0 954 240" to="360 954 240" dur="48s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="954" cy="240" r="118" fill="#E5D8C5" fill-opacity="0.06"/>
+
+    <!-- Crosshair Axes -->
+    <line x1="780" y1="240" x2="1128" y2="240" stroke="#E5D8C5" stroke-width="0.6" stroke-opacity="0.25"/>
+    <line x1="954" y1="74" x2="954" y2="450" stroke="#E5D8C5" stroke-width="0.6" stroke-opacity="0.25"/>
+
+    <!-- Stylized Editorial Character Portrait (Three-Quarter Silhouette + Line Art) -->
+    <!-- Shoulders & Structured Jacket -->
+    <path d="M 818 470 C 824 390, 868 352, 916 342 L 954 368 L 992 342 C 1040 352, 1084 390, 1090 470 Z" fill="#E5D8C5" fill-opacity="0.14" stroke="#E5D8C5" stroke-width="2"/>
+    <path d="M 916 342 L 954 416 L 992 342" fill="none" stroke="#E5D8C5" stroke-width="1.8"/>
+    <path d="M 885 358 L 902 470 M 1023 358 L 1006 470" fill="none" stroke="#E5D8C5" stroke-width="1" stroke-opacity="0.4"/>
+
+    <!-- Neck -->
+    <path d="M 932 308 L 930 348 L 978 348 L 976 308" fill="#54252F" stroke="#E5D8C5" stroke-width="2"/>
+
+    <!-- Head & Jawline -->
+    <path d="M 906 218 C 904 166, 932 142, 960 144 C 992 146, 1012 174, 1008 224 C 1006 264, 984 308, 954 314 C 928 314, 908 274, 906 218 Z" fill="#54252F" stroke="#E5D8C5" stroke-width="2.2"/>
+
+    <!-- Sculpted Hair -->
+    <path d="M 902 222 C 896 178, 914 134, 958 130 C 998 128, 1022 160, 1014 208 C 1006 184, 988 172, 958 174 C 932 176, 914 192, 902 222 Z" fill="#E5D8C5"/>
+
+    <!-- Minimalist Glasses / Tech Visor Frame -->
+    <rect x="920" y="216" width="32" height="18" rx="3" fill="#E5D8C5" fill-opacity="0.12" stroke="#E5D8C5" stroke-width="1.8"/>
+    <rect x="962" y="216" width="32" height="18" rx="3" fill="#E5D8C5" fill-opacity="0.12" stroke="#E5D8C5" stroke-width="1.8"/>
+    <line x1="952" y1="224" x2="962" y2="224" stroke="#E5D8C5" stroke-width="1.8"/>
+
+    <!-- Subtle Editorial Nose & Expression Line -->
+    <path d="M 956 226 L 952 254 L 962 256" fill="none" stroke="#E5D8C5" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 940 278 Q 956 284 972 276" fill="none" stroke="#E5D8C5" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Studio Headphone / Hardware Ear-cup Detail -->
+    <rect x="896" y="208" width="12" height="38" rx="5" fill="#E5D8C5"/>
+    <path d="M 902 208 C 904 142, 932 122, 960 122 C 990 122, 1014 144, 1014 208" fill="none" stroke="#E5D8C5" stroke-width="2.5" stroke-opacity="0.75"/>
+
+    <!-- Caption Stamp -->
+    <rect x="776" y="424" width="150" height="24" rx="2" fill="#54252F" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.5"/>
+    <text x="851" y="440" fill="#E5D8C5" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2" text-anchor="middle">FIG.01 — BUILDER</text>
+  </g>
+</svg>
