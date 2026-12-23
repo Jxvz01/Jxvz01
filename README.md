@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- 00 // HERO BANNER -->
-<img src="./assets/hero.svg" alt="H. Jeevan — Curious enough to imagine. Stubborn enough to build." width="100%" />
+<img src="./assets/hero-banner.jpg" alt="H. Jeevan — Curious enough to imagine. Stubborn enough to build." width="100%" />
 
 <br/>
 
