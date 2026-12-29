@@ -5,7 +5,7 @@
   <!-- Top Metrics Row -->
   <g transform="translate(40, 42)">
     <text x="0" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">YEAR CONTRIBUTIONS</text>
-    <text x="0" y="34" fill="#E5D8C5" font-family="Georgia, serif" font-size="30" font-weight="700">9,427</text>
+    <text x="0" y="34" fill="#E5D8C5" font-family="Georgia, serif" font-size="30" font-weight="700">9,359</text>
 
     <line x1="210" y1="-12" x2="210" y2="44" stroke="#E5D8C5" stroke-width="0.8" stroke-opacity="0.22"/>
     <text x="235" y="0" fill="#E5D8C5" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">PUBLIC REPOS</text>
